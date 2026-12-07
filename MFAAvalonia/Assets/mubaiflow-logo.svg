@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="MubaiFlow">
+  <defs>
+    <linearGradient id="background" x1="32" y1="24" x2="224" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#176A73"/>
+      <stop offset="1" stop-color="#092F3A"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#background)"/>
+  <path d="M58 174V88C58 74 68 64 82 64C90 64 97 68 102 76L128 116L154 76C159 68 166 64 174 64C188 64 198 74 198 88V174"
+        fill="none" stroke="#F7FFFC" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58 201C82 184 101 211 128 195C153 180 177 190 198 174"
+        fill="none" stroke="#79E1CF" stroke-width="11" stroke-linecap="round"/>
+</svg>
